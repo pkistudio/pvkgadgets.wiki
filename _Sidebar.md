@@ -6,6 +6,7 @@
 - [[Core API|Core-API]]
 - [[PKCS#12 API|PKCS12-API]]
 - [[Embedding]]
+- [[Testing]]
 - [[Development]]
 
 ## Links

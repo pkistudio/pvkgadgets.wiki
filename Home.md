@@ -17,6 +17,7 @@ Current package version: `0.4.2`
 - [[Core API|Core-API]]: use `PvkGadgetsCore` for WebCrypto key generation, PEM/DER helpers, SubjectDN, CSR, certificates, and key matching.
 - [[PKCS#12 API|PKCS12-API]]: use the standalone PKCS#12 import and export helpers.
 - [[Embedding|Embedding]]: mount the application in a browser page or Webview host.
+- [[Testing|Testing]]: understand what the standard checks cover and where browser verification is still needed.
 - [[Development|Development]]: local checks, package entry points, wiki preview, and release notes.
 
 ## Key Guarantees
