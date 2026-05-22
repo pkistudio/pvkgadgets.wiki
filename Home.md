@@ -2,6 +2,8 @@
 
 Private Key Gadgets is a browser-based PKI key material tool and reusable TypeScript API. It generates, imports, exports, and inspects private-key related objects in the browser, while using PkiStudioJS as the embedded ASN.1 DER viewer.
 
+![Private Key Gadgets screenshot](images/pvkgadgets.jpg)
+
 The package is published as:
 
 ```sh

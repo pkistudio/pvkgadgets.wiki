@@ -2,6 +2,8 @@
 
 The browser application combines a Private Key Gadgets key tree with an embedded PkiStudioJS ASN.1 viewer.
 
+![Private Key Gadgets browser app screenshot](images/pvkgadgets.jpg)
+
 ## Key Tree
 
 The left pane stores one or more top-level key pair items. Each key pair can contain child items for:
